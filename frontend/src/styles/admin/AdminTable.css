@@ -1,0 +1,232 @@
+/* ================= ADMIN TABLE CONTAINER ================= */
+.admin-table-container {
+  padding: 20px;
+}
+
+/* ================= ADMIN TABLE CARD ================= */
+.admin-table {
+  max-width: 1200px;
+  margin: auto;
+  padding: 25px 20px;
+  background: #fff0f7; /* soft pastel pink */
+  border-radius: 16px;
+  box-shadow: 0 6px 20px rgba(255, 110, 180, 0.1);
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  color: #333;
+  overflow-x: auto;
+  transition: all 0.3s;
+}
+
+/* Table heading */
+.admin-table h2 {
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 25px;
+  color: #ff6eb4;
+  text-align: center;
+  border-bottom: 2px dashed #ffc0dd;
+  padding-bottom: 12px;
+  border-radius: 12px;
+}
+
+/* ================= CONTACT INFO CARDS ================= */
+.admin-contact-settings {
+  margin-bottom: 30px;
+  text-align: center;
+}
+
+.admin-contact-settings h3 {
+  font-size: 22px;
+  font-weight: 600;
+  margin-bottom: 12px;
+  color: #ff6eb4;
+}
+
+.info-cards {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px;
+  margin-bottom: 10px;
+}
+
+.info-cards .card {
+  background: #fff5fb;
+  border-radius: 12px;
+  padding: 20px 15px;
+  flex: 1 1 220px;
+  min-width: 200px;
+  box-shadow: 0 4px 15px rgba(255, 110, 180, 0.15);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.info-cards .card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(255, 110, 180, 0.25);
+}
+
+.info-cards h4 {
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 8px;
+  color: #ff6eb4;
+}
+
+.info-cards input {
+  width: 100%;
+  padding: 8px 10px;
+  font-size: 14px;
+  border-radius: 8px;
+  border: 1px solid #ffc0dd;
+  outline: none;
+  transition: border 0.3s;
+}
+
+.info-cards input:focus {
+  border-color: #ff6eb4;
+}
+
+/* Save button */
+.save-btn {
+  padding: 10px 18px;
+  font-size: 15px;
+  font-weight: 600;
+  color: #fff;
+  background: #ff6eb4;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: all 0.3s;
+  box-shadow: 0 4px 12px rgba(255, 110, 180, 0.2);
+}
+
+.save-btn:hover:not(:disabled) {
+  background: #ff4d94;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 18px rgba(255, 77, 148, 0.3);
+}
+
+.save-btn:disabled {
+  background: #ffc0dd;
+  cursor: not-allowed;
+  box-shadow: none;
+}
+
+/* Save message */
+.admin-contact-settings p {
+  margin-top: 8px;
+  font-size: 14px;
+}
+
+/* ================= TABLE STYLING ================= */
+.admin-table table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  min-width: 800px;
+  background: #fff5fb;
+  border-radius: 12px;
+  overflow: hidden;
+  font-size: 14px;
+}
+
+.admin-table thead {
+  background-color: #ff85c0;
+  color: #fff;
+  font-weight: 600;
+}
+
+.admin-table th,
+.admin-table td {
+  text-align: left;
+  padding: 12px 15px;
+}
+
+.admin-table th:first-child {
+  border-top-left-radius: 12px;
+}
+
+.admin-table th:last-child {
+  border-top-right-radius: 12px;
+}
+
+.admin-table tbody tr {
+  transition: background-color 0.3s, transform 0.2s;
+  cursor: pointer;
+}
+
+.admin-table tbody tr:hover {
+  background-color: #ffe0f7;
+  transform: scale(1.01);
+}
+
+.admin-table td {
+  border-bottom: 1px solid #ffd6e7;
+}
+
+/* Delete button */
+.admin-table button.delete-btn {
+  background-color: #ff6b81;
+  color: #fff;
+  border: none;
+  padding: 6px 14px;
+  border-radius: 10px;
+  font-size: 13px;
+  cursor: pointer;
+  transition: all 0.3s;
+  box-shadow: 0 2px 6px rgba(255, 107, 129, 0.2);
+}
+
+.admin-table button.delete-btn:hover {
+  background-color: #ff4d6a;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(255, 77, 106, 0.3);
+}
+
+.admin-table button.status-btn {
+  padding: 6px 12px;
+  border: none;
+  border-radius: 8px;
+  font-size: 12px;
+  font-weight: 600;
+  color: #fff;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.admin-table button.status-btn.read {
+  background-color: #28a745;
+}
+
+.admin-table button.status-btn.unread {
+  background-color: #ffc107;
+  color: #333;
+}
+
+/* Messages fallback */
+.admin-table p {
+  font-size: 16px;
+  color: #555;
+  text-align: center;
+  margin-top: 20px;
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 768px) {
+  .info-cards {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .admin-table th,
+  .admin-table td {
+    font-size: 13px;
+    padding: 10px 8px;
+  }
+}
+
+@media (max-width: 480px) {
+  .admin-table h2 {
+    font-size: 22px;
+  }
+}

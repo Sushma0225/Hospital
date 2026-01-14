@@ -1,0 +1,119 @@
+/* General */
+.departments-page {
+  font-family: 'Poppins', Arial, sans-serif;
+  background-color: #f2e6e6;
+  color: #333;
+  padding-bottom: 50px;
+}
+
+/* Hero Section */
+.departments-hero {
+  height: 200px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.departments-hero .hero-text {
+  color: rgb(129, 27, 27);
+  text-align: center;
+}
+
+.departments-hero h1 {
+  font-size: 44px;
+  font-weight: 700;
+}
+
+.departments-hero p {
+  font-size: 18px;
+  margin-top: 10px;
+}
+
+/* Section */
+.section {
+  max-width: 1200px;
+  margin: 80px auto;
+  padding: 0 20px;
+}
+
+.section h2 {
+  font-size: 32px;
+  color: #007bff;
+  text-align: center;
+  margin-bottom: 40px;
+  position: relative;
+}
+
+.section h2::after {
+  content: "";
+  width: 70px;
+  height: 4px;
+  background: #007bff;
+  display: block;
+  margin: 10px auto 0;
+  border-radius: 2px;
+}
+
+/* Grid */
+.departments-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+}
+
+/* Card */
+.department-card {
+  background: white;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+  transition: transform 0.3s, box-shadow 0.3s;
+  opacity: 0; /* hidden initially for animation */
+  transform: translateY(40px); /* start position */
+}
+
+/* Hover effect */
+.department-card:hover {
+  transform: translateY(-10px) scale(1.03);
+  box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+}
+
+/* Card Image */
+.department-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+/* Card Content */
+.department-card h3 {
+  font-size: 22px;
+  color: #007bff;
+  margin: 20px 20px 10px;
+}
+
+.department-card p {
+  font-size: 16px;
+  margin: 0 20px 25px;
+  color: #555;
+  line-height: 1.6;
+}
+
+/* ================= ANIMATIONS ================= */
+@keyframes fadeLeft { from { opacity: 0; transform: translateX(-60px);} to { opacity:1; transform: translateX(0);} }
+@keyframes fadeRight { from { opacity: 0; transform: translateX(60px);} to { opacity:1; transform: translateX(0);} }
+@keyframes fadeTop { from { opacity: 0; transform: translateY(-60px);} to { opacity:1; transform: translateY(0);} }
+@keyframes fadeBottom { from { opacity: 0; transform: translateY(60px);} to { opacity:1; transform: translateY(0);} }
+
+.animate-left, .animate-right, .animate-top, .animate-bottom { opacity: 0; }
+
+.in-view.animate-left { animation: fadeLeft 1.8s forwards; }
+.in-view.animate-right { animation: fadeRight 1.8s forwards; }
+.in-view.animate-top { animation: fadeTop 1.8s forwards; }
+.in-view.animate-bottom { animation: fadeBottom 1.8s forwards; }
+
+/* Responsive */
+@media (max-width: 768px) {
+  .departments-hero h1 { font-size: 36px; }
+  .departments-hero p { font-size: 16px; }
+}

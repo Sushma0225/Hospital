@@ -1,0 +1,36 @@
+.home {
+width: 100%;
+background-color: #f2e6e6;
+}
+  .photo {
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  height: 100px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding-top: 900px;
+  position: relative;
+}
+.content {
+  padding: 40px 120px;
+  border-radius: 10px;
+  text-align: center;
+  margin-top: 200px;
+  position: absolute;    /* 🔑 text over image */
+  top: 30px; 
+  line-height: 1.4; 
+  font-family: 'Arial', sans-serif;
+  color: rgb(45, 144, 15); 
+}
+.content h1 {
+  font-size: 40px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.content p {
+  font-size: 40px; 
+  font-weight: normal; 
+}

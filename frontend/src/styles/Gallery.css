@@ -1,0 +1,96 @@
+/* General Page Styles */
+.gallery-page {
+  font-family: 'Poppins', Arial, sans-serif;
+  color: #333;
+  padding-bottom: 50px;
+  background-color: #f2e6e6;
+}
+
+/* Hero Section */
+.gallery-hero {
+  background-size: cover;
+  background-position: center;
+  height: 200px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+}
+
+.gallery-hero::after {
+  content: "";
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+}
+
+.hero-text {
+  position: relative;
+  text-align: center;
+  color: white;
+  padding: 0 20px;
+}
+
+.hero-text h1 {
+  font-size: 42px;
+  font-weight: 700;
+}
+
+.hero-text p {
+  font-size: 18px;
+  margin-top: 10px;
+}
+
+/* Gallery Section */
+.gallery-section {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); /* increased min width */
+  gap: 25px; /* slightly bigger gap */
+  padding: 50px 40px; /* more padding around gallery */
+}
+
+.gallery-item {
+  position: relative;
+  overflow: hidden;
+  border-radius: 15px;
+  box-shadow: 0 12px 30px rgba(0,0,0,0.12);
+  transition: transform 0.4s, box-shadow 0.4s;
+}
+
+.gallery-item img {
+  width: 100%;
+  height: 350px; /* increased height */
+  object-fit: cover;
+  transition: transform 0.5s;
+}
+
+.gallery-item:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 25px 45px rgba(0,0,0,0.18);
+}
+
+.gallery-item:hover img {
+  transform: scale(1.12); /* slightly larger zoom on hover */
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .gallery-item img {
+    height: 300px; /* adjust for smaller screens */
+  }
+}
+
+@media (max-width: 768px) {
+  .hero-text h1 {
+    font-size: 32px;
+  }
+  .hero-text p {
+    font-size: 16px;
+  }
+  .gallery-item img {
+    height: 250px; /* smaller for mobile */
+  }
+  .gallery-section {
+    padding: 40px 20px;
+  }
+}
